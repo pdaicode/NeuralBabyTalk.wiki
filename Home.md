@@ -1,5 +1,9 @@
 **Study Notes**
 
+# Abbreviations
+- ppl: proposals
+
+# Notes
 The code is closely aligned with [Self-critical Sequence Training for Image Captioning](https://github.com/pdaicode/self-critical.pytorch)
 
 
