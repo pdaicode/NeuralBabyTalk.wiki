@@ -6,7 +6,7 @@
 # Notes
 The code is closely aligned with [Self-critical Sequence Training for Image Captioning](https://github.com/pdaicode/self-critical.pytorch)
 
-- Region feature
+- Region feature [[Code]](https://github.com/pdaicode/NeuralBabyTalk/blob/master/misc/model.py#L195)
 
 Paper location Page 5, Section 3.4 (Region feature)
 
