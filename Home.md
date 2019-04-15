@@ -6,6 +6,13 @@
 # Notes
 The code is closely aligned with [Self-critical Sequence Training for Image Captioning](https://github.com/pdaicode/self-critical.pytorch)
 
+- Region feature
+
+Paper location Page 5, Section 3.4 (Region feature)
+
+v_i = [v^p_i; v^l_i; v^g_i]
+
+pool_feats = torch.cat((pool_feats, loc_feats, label_feat), 2)
 
 - ./misc/CaptionModel.py
 Beam search
