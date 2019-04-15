@@ -9,3 +9,8 @@ Beam search
 - NeuralBabyTalk/misc/rewards.py
 
 - NeuralBabyTalk/misc/model.py
+
+misc/model.py#L129 refers to the sample [1](approximation after Eq(3))
+
+# Reference
+[1] Self-critical Sequence Training for Image Captioning
