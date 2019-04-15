@@ -10,7 +10,7 @@ Beam search
 
 - ./misc/model.py
 
-[misc/model.py#L129](https://github.com/pdaicode/NeuralBabyTalk/blob/master/misc/model.py#L129) refers to the sample [1](approximation after Eq(3))
+[misc/model.py#L129](https://github.com/pdaicode/NeuralBabyTalk/blob/master/misc/model.py#L129) refers to the sample [1], approximation after Eq(3) [[code]](https://github.com/pdaicode/NeuralBabyTalk/blob/master/misc/model.py#L290)
 
 # Reference
 [1] Self-critical Sequence Training for Image Captioning
