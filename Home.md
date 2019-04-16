@@ -1,5 +1,10 @@
 **Study Notes**
 
+Please refer to the following repo for more details.
+
+https://github.com/pdaicode/ImageCaptioning/wiki
+
+
 # Abbreviations
 - ppl: proposals
 
